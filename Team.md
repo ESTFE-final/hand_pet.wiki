@@ -24,11 +24,10 @@
 |------|---|---|
 |main|main|프로덕션 스냅샷 가장 최신의 배포된 버전|
 |develop|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|feature 이슈번호-이름 feature/1-branch-name|dev에 병합|
-|hotfix|hotfix/이슈번호 hotfix/#911|메인에 병합|
+|feature|feature 이슈번호-이름 feature/1-branch-name|develop에 병합|
+|hotfix|hotfix/이슈번호 hotfix/#911|main에 병합|
 ## Lint 규칙
 ### 주요 규칙
-* space는 두 칸, 탭은 사용하지 않습니다.
 * 오직 single quote 만 사용합니다.
 * var 는 사용하지 않습니다.
 * 키워드 다음엔 스페이스 하나를 띄워주세요.
