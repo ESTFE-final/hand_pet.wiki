@@ -43,5 +43,5 @@
 
 * others : camelCase
 ## node & npm 버전 통일
-* node : v20.15.1
-* npm : v10.7.0
+* node : v20.17.0
+* npm : v10.8.2
